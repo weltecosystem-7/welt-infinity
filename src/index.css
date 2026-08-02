@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Instrument Serif", "Cormorant Garamond", Georgia, serif;
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-body: "Newsreader", Georgia, serif;
+  
+  --color-paper: #F8F5F0;
+  --color-ink: #0F0F0E;
+  --color-ink-soft: #2B2B28;
+  --color-stone: #E9E2D6;
+  --color-stone-dark: #D6CEBE;
+  --color-line: #E6DFD1;
+  --color-clay: #8C7B6A;
+}
+
+* {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html {
+  background: #F8F5F0;
+  color: #0F0F0E;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  background: #F8F5F0;
+  color: #0F0F0E;
+  line-height: 1.6;
+}
+
+/* Classic selection */
+::selection {
+  background: #0F0F0E;
+  color: #F8F5F0;
+}
+
+/* Subtle scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-thumb {
+  background: #D6CEBE;
+  border-radius: 10px;
+}
+
+/* Lines */
+.hairline-b {
+  border-bottom: 1px solid #E6DFD1;
+}
+.hairline-t {
+  border-top: 1px solid #E6DFD1;
+}
+
+/* Serif display defaults */
+.font-display {
+  font-family: var(--font-display);
+  font-weight: 300;
+  letter-spacing: -0.02em;
+}
+.font-serif {
+  font-family: var(--font-serif);
+}
